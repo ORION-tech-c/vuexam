@@ -1,0 +1,34 @@
+{
+  "toolbar": {
+    "title": "European Laboratory for Particle Physics",
+    "home": "Home",
+    "new-research-item": "New Research Item"
+  },
+  "home": {
+    "title": "Home",
+    "content": "Scientific Research Record Management.",
+    "my-records": "My Scientific Records",
+    "empty": "Empty"
+  },
+  "research-item-summary": {
+    "scientific-area": "Scientific Area",
+    "collection": "Collection",
+    "registered-at": "Registered At",
+    "publication-year": "Publication Year",
+    "journal-title": "Journal Title"
+  },
+  "new-research-item": {
+    "title": "New Research Item",
+    "subtitle": "Add Scientific Records to your Collection",
+    "scientific-area": "Scientific Area",
+    "record": "Research Record",
+    "create": "Create",
+    "cancel": "Cancel",
+    "duplicate-error": "This record is already registered in this collection."
+  },
+  "page-not-found": {
+    "title": "Page Not Found",
+    "content": "The path {unavailable-route} is not available.",
+    "go-home": "Go Home"
+  }
+}

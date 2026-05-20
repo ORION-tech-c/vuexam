@@ -1,0 +1,96 @@
+{
+  "research-collections": [
+    {
+      "id": 1,
+      "name": "Physics Research Collection",
+      "scientificArea": "physics"
+    },
+    {
+      "id": 2,
+      "name": "Biochemistry Research Collection",
+      "scientificArea": "biochemistry"
+    },
+    {
+      "id": 3,
+      "name": "Genomics Research Collection",
+      "scientificArea": "genomics"
+    },
+    {
+      "id": 4,
+      "name": "Medicine Research Collection",
+      "scientificArea": "medicine"
+    },
+    {
+      "id": 5,
+      "name": "Neuroscience Research Collection",
+      "scientificArea": "neuroscience"
+    },
+    {
+      "id": 6,
+      "name": "Immunology Research Collection",
+      "scientificArea": "immunology"
+    }
+  ],
+  "research-items": [
+    {
+      "id": 1,
+      "collectionId": 1,
+      "scientificArea": "physics",
+      "recordId": "39881234",
+      "recordTitle": "Advanced Particle Detection in High Energy Physics",
+      "journalTitle": "Physics Research Journal",
+      "publicationYear": "2025",
+      "registeredAt": "2026-05-17T09:30:00Z"
+    },
+    {
+      "id": 2,
+      "collectionId": 2,
+      "scientificArea": "biochemistry",
+      "recordId": "39762418",
+      "recordTitle": "Protein Structure Analysis in Modern Biochemistry",
+      "journalTitle": "Biochemistry Advances",
+      "publicationYear": "2025",
+      "registeredAt": "2026-05-17T10:30:00Z"
+    },
+    {
+      "id": 3,
+      "collectionId": 3,
+      "scientificArea": "genomics",
+      "recordId": "39671125",
+      "recordTitle": "Genomic Data Processing for Biomedical Research",
+      "journalTitle": "Genome Research Letters",
+      "publicationYear": "2025",
+      "registeredAt": "2026-05-17T11:00:00Z"
+    },
+    {
+      "id": 4,
+      "collectionId": 4,
+      "scientificArea": "medicine",
+      "recordId": "39584210",
+      "recordTitle": "Clinical Evidence Management in Medical Research",
+      "journalTitle": "Medical Science Review",
+      "publicationYear": "2024",
+      "registeredAt": "2026-05-17T11:30:00Z"
+    },
+    {
+      "id": 5,
+      "collectionId": 5,
+      "scientificArea": "neuroscience",
+      "recordId": "39451722",
+      "recordTitle": "Neural Activity Mapping Using AI Techniques",
+      "journalTitle": "Neuroscience Today",
+      "publicationYear": "2025",
+      "registeredAt": "2026-05-17T12:00:00Z"
+    },
+    {
+      "id": 6,
+      "collectionId": 6,
+      "scientificArea": "immunology",
+      "recordId": "39360819",
+      "recordTitle": "Immunological Response Prediction Models",
+      "journalTitle": "Journal of Immunology Research",
+      "publicationYear": "2025",
+      "registeredAt": "2026-05-17T12:30:00Z"
+    }
+  ]
+}

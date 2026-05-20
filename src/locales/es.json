@@ -1,0 +1,34 @@
+{
+  "toolbar": {
+    "title": "Laboratorio Europeo de Física de Partículas",
+    "home": "Inicio",
+    "new-research-item": "Nuevo Elemento de Investigación"
+  },
+  "home": {
+    "title": "Inicio",
+    "content": "Gestión de Registros de Investigación Científica.",
+    "my-records": "Mis Registros Científicos",
+    "empty": "Vacío"
+  },
+  "research-item-summary": {
+    "scientific-area": "Área Científica",
+    "collection": "Colección",
+    "registered-at": "Registrado el",
+    "publication-year": "Año de Publicación",
+    "journal-title": "Título de la Revista"
+  },
+  "new-research-item": {
+    "title": "Nuevo Elemento de Investigación",
+    "subtitle": "Añadir Registros Científicos a su Colección",
+    "scientific-area": "Área Científica",
+    "record": "Registro de Investigación",
+    "create": "Crear",
+    "cancel": "Cancelar",
+    "duplicate-error": "Este registro ya está registrado en esta colección."
+  },
+  "page-not-found": {
+    "title": "Página No Encontrada",
+    "content": "La ruta {unavailable-route} no está disponible.",
+    "go-home": "Ir al Inicio"
+  }
+}
